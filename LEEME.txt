@@ -1,0 +1,11 @@
+Enciclopedia SAXS para GitHub Pages
+
+Subí a un repositorio de GitHub TODO lo que hay en esta carpeta (index.html y la carpeta imagenes) y activá
+Settings → Pages → Branch: main / (root). La página queda en https://<usuario>.github.io/<repositorio>/
+
+Cada vez que alguien la abre lee la planilla de Google "Programación" en vivo: stock, tránsito y pedidos se
+actualizan solos, sin volver a subir nada. Hay que volver a generar y subir index.html solo si cambian las fichas,
+las fotos, las ventas o el diseño (node _herramientas/publicar.js).
+
+La planilla tiene que seguir compartida como "Cualquier persona con el enlace puede ver".
+Generado el 14/12/2026, 01:53:14.
